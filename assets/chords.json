@@ -1,0 +1,67 @@
+[
+  {
+    "name": "C Major",
+    "key": "C",
+    "suffix": "maj",
+    "positions": [
+      { "string": 6, "fret": -1 },
+      { "string": 5, "fret": 3, "finger": 3 },
+      { "string": 4, "fret": 2, "finger": 2 },
+      { "string": 3, "fret": 0 },
+      { "string": 2, "fret": 1, "finger": 1 },
+      { "string": 1, "fret": 0 }
+    ]
+  },
+  {
+    "name": "G Major",
+    "key": "G",
+    "suffix": "maj",
+    "positions": [
+      { "string": 6, "fret": 3, "finger": 3 },
+      { "string": 5, "fret": 2, "finger": 2 },
+      { "string": 4, "fret": 0 },
+      { "string": 3, "fret": 0 },
+      { "string": 2, "fret": 0 },
+      { "string": 1, "fret": 3, "finger": 4 }
+    ]
+  },
+  {
+    "name": "A Minor",
+    "key": "A",
+    "suffix": "m",
+    "positions": [
+      { "string": 6, "fret": -1 },
+      { "string": 5, "fret": 0 },
+      { "string": 4, "fret": 2, "finger": 2 },
+      { "string": 3, "fret": 2, "finger": 3 },
+      { "string": 2, "fret": 1, "finger": 1 },
+      { "string": 1, "fret": 0 }
+    ]
+  },
+  {
+    "name": "E Minor",
+    "key": "E",
+    "suffix": "m",
+    "positions": [
+      { "string": 6, "fret": 0 },
+      { "string": 5, "fret": 2, "finger": 2 },
+      { "string": 4, "fret": 2, "finger": 3 },
+      { "string": 3, "fret": 0 },
+      { "string": 2, "fret": 0 },
+      { "string": 1, "fret": 0 }
+    ]
+  },
+  {
+    "name": "D Major",
+    "key": "D",
+    "suffix": "maj",
+    "positions": [
+      { "string": 6, "fret": -1 },
+      { "string": 5, "fret": -1 },
+      { "string": 4, "fret": 0 },
+      { "string": 3, "fret": 2, "finger": 1 },
+      { "string": 2, "fret": 3, "finger": 3 },
+      { "string": 1, "fret": 2, "finger": 2 }
+    ]
+  }
+]
